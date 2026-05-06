@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-jose[cryptography]
+passlib[bcrypt]
+sqlmodel
+aiosqlite
+python-multipart
+pytest
+pytest-asyncio
+httpx
